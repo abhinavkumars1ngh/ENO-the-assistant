@@ -5,6 +5,8 @@
 [![Apple MLX](https://img.shields.io/badge/Apple_MLX-000000?style=flat&logo=apple&logoColor=white)](https://github.com/ml-explore/mlx)
 [![Qdrant](https://img.shields.io/badge/Qdrant-E2104C?style=flat&logo=qdrant&logoColor=white)](https://qdrant.tech/)
 
+[iPhone testing and availability](docs/iphone-testing.md)
+
 A local-first AI assistant built around on-device LLM inference, real-time streaming, voice interaction, retrieval, and web search.
 
 ENO is an AI assistant designed to keep the core intelligence and data pipeline local instead of relying entirely on cloud-hosted AI APIs. It combines locally running Gemma and Qwen models, Apple MLX, Whisper-based speech recognition, Qdrant, Redis, and a FastAPI/WebSocket backend with a remotely accessible Next.js frontend.
