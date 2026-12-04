@@ -5,7 +5,7 @@
 [![Apple MLX](https://img.shields.io/badge/Apple_MLX-000000?style=flat&logo=apple&logoColor=white)](https://github.com/ml-explore/mlx)
 [![Qdrant](https://img.shields.io/badge/Qdrant-E2104C?style=flat&logo=qdrant&logoColor=white)](https://qdrant.tech/)
 
-[iPhone testing and availability](docs/iphone-testing.md)
+[Open-source mobile protocol](mobile/README.md) · [iPhone testing and availability](docs/iphone-testing.md)
 
 A local-first AI assistant built around on-device LLM inference, real-time streaming, voice interaction, retrieval, and web search.
 
