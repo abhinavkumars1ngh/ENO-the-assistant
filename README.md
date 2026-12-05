@@ -1,19 +1,10 @@
-# ENO - Local-First AI Assistant 
+# ENO companion backend and web app
 
-[![Next.js](https://img.shields.io/badge/Next.js-black?style=flat&logo=next.js)](https://nextjs.org/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
-[![Apple MLX](https://img.shields.io/badge/Apple_MLX-000000?style=flat&logo=apple&logoColor=white)](https://github.com/ml-explore/mlx)
-[![Qdrant](https://img.shields.io/badge/Qdrant-E2104C?style=flat&logo=qdrant&logoColor=white)](https://qdrant.tech/)
+I started ENO to help people feel heard and to make everyday life a little easier. The phone companion grew out of the local-first assistant in this repository.
 
-[Open-source mobile protocol](mobile/README.md) · [iPhone testing and availability](docs/iphone-testing.md)
+**[Visit the ENO project](https://github.com/abhinavkumars1ngh/ENO-AI)** for the bear, the open device protocol, and contributor instructions. The [Android beta downloads](https://github.com/abhinavkumars1ngh/ENO-the-assistant/releases/tag/android-beta-1) stay here.
 
-A local-first AI assistant built around on-device LLM inference, real-time streaming, voice interaction, retrieval, and web search.
-
-ENO is an AI assistant designed to keep the core intelligence and data pipeline local instead of relying entirely on cloud-hosted AI APIs. It combines locally running Gemma and Qwen models, Apple MLX, Whisper-based speech recognition, Qdrant, Redis, and a FastAPI/WebSocket backend with a remotely accessible Next.js frontend.
-
-The goal is simple: **build an assistant where I have control over the models, inference pipeline, memory, tools, and infrastructure instead of treating an LLM API as a black box.**
-
----
+This repository documents the earlier Next.js frontend, FastAPI backend, and Apple MLX inference stack.
 
 ## Architecture
 
@@ -213,11 +204,3 @@ ENO is an actively developing experiment in understanding end-to-end AI systems.
 | **Orchestration** | Python (`start_project.py`) |
 
 ---
-
-## Why I Built It
-
-I wanted to understand what actually happens between **"I send a message"** and **"the AI responds."** 
-
-Building ENO forced me to deal with every single layer in between: model loading, hardware memory limits, quantization, semantic retrieval, WebSockets, streaming buffers, service orchestration, local networking, voice processing, and web tools. 
-
-ENO is less about building another chat interface and more about building an ecosystem where **every layer is something I can inspect, modify, and experiment with.** That is the main reason I built ENO this way.
